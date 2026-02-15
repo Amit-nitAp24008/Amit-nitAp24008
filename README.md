@@ -1,18 +1,14 @@
 <h1 align="center">Hi 👋, I'm Amit kumar</h1>
 <h3 align="center">Full Stack Web Developer | ECE Student | Aspiring Software Engineer</h3>
+<h3 align="">About me</h3>
 
 
 
+   
 
 - 🔭 I’m currently working on [ECE Society Full Stack Website (Frontend + Backend + Admin Panel)](https://github.com/Amit-nitAp24008/Society_website)
 
 - 🌱 I’m currently learning **Backend Architecture, TanStack Query,React,Next.js**
-
-- 👯 I’m looking to collaborate on **Full Stack / React / Node.js based real-world projects**
-
-- 💬 Ask me about **React, Next.js, Node.js, Express, MongoDB, API integration, deployment**
-
-- 📫 How to reach me **amitk24479@gmail.com**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1RaUfr-9d0CbfnjgnafMKQWHByBwlKZAY/view?usp=drive_link](https://drive.google.com/file/d/1RaUfr-9d0CbfnjgnafMKQWHByBwlKZAY/view?usp=drive_link)
 
